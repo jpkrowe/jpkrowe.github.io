@@ -4,7 +4,7 @@ author_profile: true
 title: "James (Jamie) Rowe"
 ---
 
-I am a Research Software Engineer helping maintain and develop [MDAnalysis](https://www.mdanalysis.org/). My expertise lies in the areas of molecular simulation, computational chemistry and biophysics.
+I am a Research Software Engineer helping maintain and develop [MDAnalysis](https://www.mdanalysis.org/). My expertise lies in the areas of molecular simulation, computational chemistry and biophysics. I am based at Kings College London in [Micaela Matta's research group](https://www.mattaresearch.com/).
 
 My PhD research focused on using molecular dynamics simulations to understand how the molecular structure of collagen gives rise to its mechanical behaviour, from how chemical bonds rupture under tensile stress to how water drives collagen contraction.
 
