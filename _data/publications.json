@@ -1,0 +1,103 @@
+[
+  {
+    "title": "The Molecular Origin of Water-Mediated Collagen Contraction",
+    "authors": [
+      {
+        "name": "James Preston Rowe",
+        "me": true
+      },
+      {
+        "name": "Peter Fratzl",
+        "me": false
+      },
+      {
+        "name": "Daniele Dini",
+        "me": false
+      },
+      {
+        "name": "N. M. Harrison",
+        "me": false
+      },
+      {
+        "name": "Richard L. Abel",
+        "me": false
+      },
+      {
+        "name": "Ulrich N. Hansen",
+        "me": false
+      }
+    ],
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "year": 2026,
+    "date": "2026-03-29",
+    "type": "preprint",
+    "doi": "https://doi.org/10.64898/2026.03.27.713712",
+    "citations": 0
+  },
+  {
+    "title": "Integrating computational and experimental advances in bone multiscale mechanics",
+    "authors": [
+      {
+        "name": "James Rowe",
+        "me": true
+      },
+      {
+        "name": "Sabrina Chin-yun Shen",
+        "me": false
+      },
+      {
+        "name": "Amadeus C. S. de Alcântara",
+        "me": false
+      },
+      {
+        "name": "Munir S. Skaf",
+        "me": false
+      },
+      {
+        "name": "Daniele Dini",
+        "me": false
+      },
+      {
+        "name": "N. M. Harrison",
+        "me": false
+      },
+      {
+        "name": "Ulrich N. Hansen",
+        "me": false
+      },
+      {
+        "name": "Markus J. Buehler",
+        "me": false
+      },
+      {
+        "name": "Richard L. Abel",
+        "me": false
+      }
+    ],
+    "venue": "Progress in Materials Science",
+    "year": 2025,
+    "date": "2025-03-11",
+    "type": "article",
+    "doi": "https://doi.org/10.1016/j.pmatsci.2025.101474",
+    "citations": 21
+  },
+  {
+    "title": "Chemical bonds in collagen rupture selectively under tensile stress",
+    "authors": [
+      {
+        "name": "James Preston Rowe",
+        "me": true
+      },
+      {
+        "name": "Konstantin Röder",
+        "me": false
+      }
+    ],
+    "venue": "Physical Chemistry Chemical Physics",
+    "year": 2023,
+    "date": "2023-01-18",
+    "type": "article",
+    "doi": "https://doi.org/10.1039/d2cp05051j",
+    "citations": 17
+  }
+]

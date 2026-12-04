@@ -1,0 +1,28 @@
+{% comment %}
+  Renders publications from _data/publications.json (fetched from OpenAlex).
+  Params: selected=true  -> only DOIs listed under `selected` in _data/publication_overrides.yml
+          by_year=true   -> group under year headings
+{% endcomment %}
+{% assign overrides = site.data.publication_overrides %}
+{% assign last_year = nil %}
+<ol class="pub-list">
+{% for pub in site.data.publications %}
+  {% if overrides.hidden contains pub.doi %}{% continue %}{% endif %}
+  {% if include.selected %}{% unless overrides.selected contains pub.doi %}{% continue %}{% endunless %}{% endif %}
+  {% if include.by_year and pub.year != last_year %}
+    </ol><h2 class="pub-year">{{ pub.year }}</h2><ol class="pub-list">
+    {% assign last_year = pub.year %}
+  {% endif %}
+  <li class="pub">
+    <a class="pub-title" href="{{ pub.doi }}">{{ pub.title }}</a>
+    <div class="pub-authors">
+      {% for a in pub.authors %}{% if a.me %}<strong>{{ a.name }}</strong>{% else %}{{ a.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+    </div>
+    <div class="pub-meta">
+      <em>{{ pub.venue }}</em>, {{ pub.year }}
+      {% if pub.type == "preprint" %}<span class="pub-badge">Preprint</span>{% endif %}
+      {% if pub.citations > 0 %}<span class="pub-badge">Cited by {{ pub.citations }}</span>{% endif %}
+    </div>
+  </li>
+{% endfor %}
+</ol>

@@ -1,0 +1,8 @@
+# DOIs to feature on the home page
+selected:
+  - https://doi.org/10.1039/d2cp05051j
+  - https://doi.org/10.1016/j.pmatsci.2025.101474
+  - https://doi.org/10.64898/2026.03.27.713712
+
+# DOIs to hide from the site entirely (e.g. duplicates or mis-attributed works)
+hidden: []

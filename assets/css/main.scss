@@ -1,0 +1,24 @@
+---
+# Theme stylesheet plus a few additions for the publication list
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+.pub-list { list-style: none; margin-left: 0; padding-left: 0; }
+.pub { margin-bottom: 1.25em; }
+.pub-title { font-weight: bold; }
+.pub-authors, .pub-meta { font-size: 0.85em; }
+.pub-badge {
+  display: inline-block;
+  margin-left: 0.5em;
+  padding: 0 0.5em;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  font-size: 0.85em;
+}
+.pub-year { margin-top: 1em; }
+.recent-posts { list-style: none; margin-left: 0; padding-left: 0; }
+.recent-date { color: $muted-text-color; font-size: 0.8em; margin-left: 0.5em; }
