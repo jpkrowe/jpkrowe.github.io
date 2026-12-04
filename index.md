@@ -4,8 +4,8 @@ author_profile: true
 title: "James (Jamie) Rowe"
 ---
 
-I am a PhD student at Imperial College London working on molecular simulation, computational chemistry and biophysics.
-My research uses atomistic simulation to understand how the molecular structure of collagen gives rise to its mechanical behaviour, from how chemical bonds rupture under tensile stress to how water drives collagen contraction.
+I am a Research Software Engineer helping maintain and develop [MDAnalysis](https://www.mdanalysis.org/). My expertise lies in the areas of molecular simulation, computational chemistry and biophysics.
+My PhD research focused on using molecular dynamics simulations to understand how the molecular structure of collagen gives rise to its mechanical behaviour, from how chemical bonds rupture under tensile stress to how water drives collagen contraction.
 
 In 2025 I took part in Google Summer of Code with MDAnalysis and WESTPA, building on-the-fly analysis of weighted ensemble simulations using trajectory streaming.
 
